@@ -1,0 +1,67 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><link rel="manifest" href="manifest.webmanifest"><meta name="theme-color" content="#0b6e69"><link rel="icon" href="icon-192.png"><link rel="apple-touch-icon" href="apple-touch-icon.png"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700&family=Poppins:wght@400;700&family=Lora:wght@400;700&family=Baloo+2:wght@400;700&family=Fredoka:wght@400;700&family=Merriweather:wght@400;700&family=Quicksand:wght@400;700&family=Space+Grotesk:wght@400;700&family=Comic+Neue:wght@400;700&family=Atkinson+Hyperlegible:wght@400;700&display=swap"><title>Biology Revision</title><style>
+:root{color-scheme:light;--bg:#f3f8f7;--card:#fff;--ink:#12302f;--soft:#4d6665;--line:#c9dedb;--main:#0b6e69;--on:#fff;--stain:#8a2f8f;--good:#d9f2dc;--bad:#fbdedd}
+@media(prefers-color-scheme:dark){:root{color-scheme:dark;--bg:#0d1c1d;--card:#152a2b;--ink:#e5f2f0;--soft:#a3bcba;--line:#2c494a;--main:#5cc9c0;--on:#08201f;--stain:#e59be9;--good:#1d4527;--bad:#56282a}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 var(--f,Nunito),system-ui,sans-serif}
+header,main{max-width:720px;margin:auto;padding:16px}
+h1{font:700 2.2rem/1.1 var(--h,'Baloo 2'),sans-serif;margin:0;color:var(--stain)}
+h2{font:700 1.3rem var(--h,'Baloo 2'),sans-serif;color:var(--main);margin:28px 0 8px;border-bottom:2px solid var(--line)}
+nav{position:sticky;top:0;background:var(--bg);display:flex;gap:8px;overflow-x:auto;padding:8px 16px;justify-content:safe center;z-index:1}
+button{font:inherit;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:10px;padding:8px 14px;cursor:pointer}
+nav button[aria-pressed=true]{background:var(--main);color:var(--on)}
+table{width:100%;border-collapse:collapse;background:var(--card);font-size:.9rem}
+td,th{border:1px solid var(--line);padding:6px;text-align:left;vertical-align:top}
+.tip{border-left:5px solid var(--stain);background:var(--card);padding:10px 12px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
+.flip{min-height:110px;text-align:left}
+.flip b{display:block;color:var(--stain)}
+.opt{display:block;width:100%;text-align:left;margin:6px 0}
+svg{width:100%;height:auto;display:block}
+.org{cursor:pointer;outline:none}.org:hover,.org:focus-visible,.org.sel{filter:drop-shadow(0 0 6px var(--stain)) brightness(1.12)}
+#info{min-height:96px}
+#dot{transition:transform .9s ease-in-out}
+#bar{height:10px;background:var(--line);border-radius:5px;overflow:hidden}#bar i{display:block;height:100%;background:var(--stain);width:0;transition:width .3s}
+@media(prefers-reduced-motion:reduce){#dot,#bar i{transition:none}}
+.flip img{width:100%;border-radius:8px;display:block;margin-bottom:6px}
+summary{font-weight:700;cursor:pointer;padding:10px 0}
+.page{padding:0;width:100%;overflow:auto}.page img{width:100%;display:block}.page.zoom img{width:1200px}
+#look{display:flex;gap:8px;max-width:720px;margin:auto;padding:0 16px;flex-wrap:wrap}
+select{font:inherit;color:var(--ink);background:var(--card);border:2px solid var(--main);border-radius:10px;padding:6px}
+figure{margin:0 0 20px}figcaption{font-weight:700;padding-top:4px}
+.pager button:disabled{visibility:hidden}
+button:disabled{color:var(--ink);-webkit-text-fill-color:var(--ink);opacity:1}
+*{-webkit-tap-highlight-color:transparent}
+svg,.org{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+.org:focus,.org *:focus{outline:none}
+.org:hover,.org:focus-visible,.org.sel{filter:none!important;stroke:var(--stain);stroke-width:4}
+.big{font-size:1.2rem;font-weight:700}.done{background:var(--good)}.pick{outline:4px solid var(--stain)}
+.pager{display:flex;gap:8px;justify-content:space-between;align-items:center;margin:8px 0}.pager select{flex:1;min-width:0}
+h3{color:var(--stain);margin:18px 0 6px}
+.opt.right{background:var(--good)}.opt.wrong{background:var(--bad)}
+body{padding-bottom:96px;overflow-x:hidden;background-color:var(--bg);background-image:radial-gradient(circle,transparent 17px,var(--line) 18px 19px,transparent 20px),radial-gradient(circle,var(--line) 6px,transparent 7px);background-size:110px 110px,110px 110px;background-position:0 0,30px 40px}
+header{background:var(--main);color:var(--on);border-radius:0 0 28px 28px;text-align:center}header h1{color:var(--on)}
+main section{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:4px 14px 18px;touch-action:pan-y pinch-zoom}
+nav{position:fixed;top:auto;bottom:0;left:0;right:0;background:var(--card);border-top:2px solid var(--main);padding:8px 8px calc(8px + env(safe-area-inset-bottom,0px));scroll-behavior:smooth}
+nav button{flex:none;min-width:76px;font-size:.8rem;line-height:1.3}nav button span{display:block;font-size:1.5rem}
+#look{justify-content:center;margin-top:10px}
+button{transition:transform .15s,background .2s}button:active{transform:scale(.92)}
+.org:active{filter:brightness(1.2)!important}
+@keyframes inR{from{transform:translateX(60px)}to{transform:none}}@keyframes inL{from{transform:translateX(-60px)}to{transform:none}}
+@keyframes pop{0%{transform:scale(.7)}70%{transform:scale(1.06)}100%{transform:scale(1)}}
+@keyframes shake{25%{transform:translateX(-9px)}75%{transform:translateX(9px)}}
+@keyframes flip{from{transform:rotateY(90deg)}to{transform:none}}
+@keyframes bob{50%{transform:translateY(-4px)}}
+.inR{animation:inR .3s ease-out}.inL{animation:inL .3s ease-out}
+.grid button,#qs .opt{animation:pop .35s ease-out}
+.grid button.flipped{animation:flip .35s ease-out}
+.opt.right,.done{animation:pop .4s!important}.opt.wrong{animation:shake .35s!important}
+.org[data-k="1"],.org[data-k="2"],.org[data-k="4"],.org[data-k="5"],.org[data-k="9"]{animation:bob 3s ease-in-out infinite}
+.org[data-k="2"],.org[data-k="5"]{animation-delay:-1.5s}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+header a{color:var(--on)}.card{min-height:130px;animation:pop .35s ease-out}.card span{display:block;font-size:2rem}.card b{display:block;color:var(--stain)}
+.grid{grid-template-columns:repeat(auto-fill,minmax(140px,1fr))}nav{justify-content:space-around}
+.scroll{overflow-x:auto}figure img{width:100%;border-radius:12px;background:#fff}figure img.zoom{width:200%}figure{overflow:auto;margin:0 0 18px}
+.np{cursor:pointer;outline:none}.np.sel{stroke-width:24}details{border-bottom:1px solid var(--line)}
+</style></head><body><header><h1>Biology Revision</h1><p>JAMB, WAEC and NECO</p></header><main><section><h2>Pick a topic</h2><div class="grid"><a class="t" href="excretion.html"><span>💧</span>Excretion</a><a class="t" href="cell.html"><span>🔬</span>The Cell</a></div><p style="text-align:center"><button id="install" hidden>Install app</button></p></section></main>
+<style>.t{display:block;text-align:center;padding:28px 8px;border:2px solid var(--main);border-radius:20px;color:var(--ink);text-decoration:none;font-weight:700;animation:pop .4s}.t span{display:block;font-size:3rem}</style>
+<script>let ask;const b=document.getElementById('install');addEventListener('beforeinstallprompt',e=>{e.preventDefault();ask=e;b.hidden=false});b.onclick=()=>{ask.prompt();b.hidden=true};if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{})</script></body></html>
